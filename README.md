@@ -22,16 +22,13 @@ This portfolio is a single-page application (SPA) built using only HTML, CSS, an
 ## 📁 Featured Projects
 
 ### 🌧️ Rainy Days  
-A simple e-commerce site. 
-🔗 [Live Demo](https://your-live-link.com) | [GitHub Repo](https://github.com/your-repo)
+A simple e-commerce site. 🔗 [Live Demo](https://norofffeu.github.io/html-css-course-assignment-malintheier/) | [GitHub Repo](https://github.com/NoroffFEU/html-css-course-assignment-malintheier)
 
 ### 🧪 ScienCity  
-A multi-page museum website. 
-🔗 [Live Demo](https://your-live-link.com) | [GitHub Repo](https://github.com/your-repo)
+A multi-page museum website. 🔗 [Live Demo](https://malintheier.github.io/semester-project-malintheier/) | [GitHub Repo](https://github.com/malintheier/semester-project-malintheier)
 
 ### 🍽️ Culinaire  
-A blog platform.  
-🔗 [Live Demo](https://your-live-link.com) | [GitHub Repo](https://github.com/your-repo)
+A blog platform.  🔗 [Live Demo](https://malintheier-culinaire.netlify.app/) | [GitHub Repo](https://github.com/malintheier/FED1-PE1-malintheier)
 
 @malinheier
 
